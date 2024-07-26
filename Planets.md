@@ -8,7 +8,7 @@ Sapphire, which allows for more complex machinery.
 	 
 With Glowstone Ore being found here, you also unlock higher tier potions.
 
-Optionally, you can also search for a Lunar Base, which has a chance to 
+Optionally, you can also search for an Abandoned Lunar Base, which has a chance to 
 carry the unique enchantment "Frostbite," as well as containing many
 useful resources.
 	 
