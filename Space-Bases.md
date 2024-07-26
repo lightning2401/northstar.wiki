@@ -1,6 +1,7 @@
 # Space Bases
 
-Space bases can make space travel much cheaper, and are overall, pretty cool.
+Space bases do a few things: They make space travel much cheaper, 
+they're your main method of survival in space long term, and are overall, pretty cool.
 There are three main concerns when making one:
 
 ## Power
@@ -36,17 +37,20 @@ destination along with your rocket, or you can produce it in the base itself
 by using an Electrolysis Machine, which splits liquid water into oxygen and 
 hydrogen.	 
 	 
-Once Oxygen production is taken care of, the next step would be to setup a 
+Once Oxygen production is taken care of, the next step would be to setup an 
 Oxygen Sealer to make sure the environment is sufficiently oxygenated.
 Simply pump the oxygen through a pipe into the back of the oxygen sealer,
 while also giving the sealer rotational power through the bottom. Please be sure 
 that there are no places that oxygen may leak out into space. If your oxygen
 sealer keeps leaking despite the fact there are no places it could leak,
-you may have a space too large for one oxygen sealer. In that case, you may
+you may have a space too large for an oxygen sealer. In that case, you may
 have to section off parts of your base and have separate oxygen sealers for
 each area.
+
+It's important to note that adding more oxygen sealers does NOT increase the 
+amount of blocks oxygenated.
 	 
-In case an unexpected leak occurs, you can use a Oxygen Detector to sense if oxygen
+In case an unexpected leak occurs, you can use an Oxygen Detector to sense if oxygen
 is absent in an area, and seal off areas with pistons to keep them from also leaking.
 	 
 ## Temperature
@@ -61,6 +65,7 @@ Box mode is a bit more complex, where it takes the 3 scales that can be shifted 
 or down on the left of it's UI, and creates a box around itself in that shape; 
 all blocks in said box have their temperatures changed to the temperature determined
 on the regulator.
+Both modes can be used indoors or outdoors.
 	 
 Typically, you are going to want at least 2 temperature regulators: one for making a pool 
 of liquid water using Box mode, and one filling your base on Fill Environment mode. If, 
