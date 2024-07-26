@@ -25,6 +25,9 @@ There are three main concerns when making one:
 	 power production must be in place to get them up and running, but once they start,
 	 they can run perfectly fine.
 
+        -Blaze burners also can use liquid hydrogen to be super-heated, meaning steam engines
+         can be used to their full potential.
+
 --OXYGEN--
 
 	-Oxygen production is crucial to any base. There are 2 different methods
@@ -40,7 +43,7 @@ There are three main concerns when making one:
 	 that there are no places that oxygen may leak out into space. If your oxygen
 	 sealer keeps leaking despite the fact there are no places it could leak,
 	 you may have a space too large for one oxygen sealer. In that case, you may
-	 have to section off parts of your base and have seperate oxygen sealers for
+	 have to section off parts of your base and have separate oxygen sealers for
 	 each area.
 	 
 	-In case an unexpected leak occurs, you can use a Oxygen Detector to sense if oxygen
@@ -53,7 +56,7 @@ There are three main concerns when making one:
 	 
 	-Temperature regulators have 2 settings: Fill Environment mode, and Box mode.
 	 Fill Environment mode is pretty self explanatory: it's influence fills the surrounding 
-	 evironment and changes the temperature of said blocks to the temperature selected. 
+	 environment and changes the temperature of said blocks to the temperature selected. 
 	 Box mode is a bit more complex, where it takes the 3 scales that can be shifted up 
 	 or down on the left of it's UI, and creates a box around itself in that shape; 
 	 all blocks in said box have their temperatures changed to the temperature determined
