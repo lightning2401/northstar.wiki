@@ -1,0 +1,1 @@
+If all components are placed on a rocket, and the cockpit is sealed shut, as well as everything being glued together, you should be good for takeoff. Happy travels!
